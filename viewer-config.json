@@ -1,0 +1,10 @@
+{
+  "title": "Live on UbunCast",
+  "description": "Welcome to the broadcast.",
+  "theme": "dark",
+  "accent": "pink",
+  "source_url": "https://watch.tyclifford.com/media/live.m3u8",
+  "status_url": "https://watch.tyclifford.com/media/live.json",
+  "audio_only": false,
+  "analytics_url": ""
+}
